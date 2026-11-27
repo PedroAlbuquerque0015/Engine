@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="350mm"
+   height="100mm"
+   viewBox="0 0 350 100"
+   version="1.1"
+   id="svg1"
+   inkscape:version="1.4.2 (f4327f4, 2025-05-13)"
+   sodipodi:docname="documento-1.svg"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="mm"
+     showguides="true"
+     inkscape:zoom="0.53858859"
+     inkscape:cx="946.91942"
+     inkscape:cy="738.04014"
+     inkscape:window-width="1920"
+     inkscape:window-height="1057"
+     inkscape:window-x="-8"
+     inkscape:window-y="-8"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="layer1" />
+  <defs
+     id="defs1" />
+  <g
+     inkscape:label="Camada 1"
+     inkscape:groupmode="layer"
+     id="layer1">
+    <path
+       style="fill:#b3b3b3;stroke-width:0.279143"
+       d="m 359.35525,202.9745 -31.9632,-20.32105"
+       id="path2" />
+    <path
+       style="fill:#b3b3b3;stroke-width:0.279143"
+       d="m 81.268541,31.908531 -0.34369,38.297358 208.620069,1.56315 34.36904,-17.9763 -36.0875,-19.930268 z"
+       id="path3" />
+    <path
+       style="fill:#ececec;stroke-width:0.279143"
+       d="m 82.643303,69.424309 v -7.81579 l 212.400657,2.34473 24.40202,-11.332888 3.4369,1.172378 -34.02534,17.58552 z"
+       id="path4" />
+    <path
+       style="fill:#000000;stroke-width:0.279143"
+       d="m 86.767586,72.941419 h -9.62333 V 26.046681 l 10.31071,0.39079 z"
+       id="path5" />
+    <path
+       style="fill:#000000;stroke-width:0.279143"
+       d="m 79.207333,56.048069 -34.369041,-1.56316 0.343691,-9.769728 33.681659,-1.56316 z"
+       id="path6" />
+    <ellipse
+       style="fill:#ffd42a;stroke-width:0.279143"
+       id="path7"
+       cx="43.291695"
+       cy="49.600067"
+       rx="7.0456533"
+       ry="6.4480262" />
+  </g>
+</svg>
